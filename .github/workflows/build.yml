@@ -1,0 +1,40 @@
+name: Shivarpan APK बनाओ
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: google-services.json रखो (GitHub Secret से)
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            printf '%s' "$GOOGLE_SERVICES_JSON" > app/google-services.json
+          else
+            echo "::warning::GOOGLE_SERVICES_JSON secret नहीं मिला। ऐप बनेगा, पर खुलने पर 'सेटअप अधूरा' दिखाएगा।"
+          fi
+
+      - name: APK बनाओ
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: APK डाउनलोड के लिए रखो
+        uses: actions/upload-artifact@v4
+        with:
+          name: Shivarpan-APK
+          path: app/build/outputs/apk/debug/app-debug.apk

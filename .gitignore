@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+build/
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+# गोपनीय फ़ाइलें: इन्हें GitHub पर कभी न डालें
+app/google-services.json
+*.jks
+secrets.properties
+# यह debug keystore जान-बूझकर रखा गया है (हर build का signature एक जैसा रहे, ताकि APK पर APK update हो सके)
+!app/debug.keystore

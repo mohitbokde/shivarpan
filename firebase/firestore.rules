@@ -1,0 +1,71 @@
+rules_version = '2';
+
+// शिवार्पण: Firestore सुरक्षा नियम
+// असली सुरक्षा यहीं है, सिर्फ़ ऐप की स्क्रीन पर निर्भर नहीं।
+//  - Admin = वह यूज़र जिसके UID का दस्तावेज़ admins/{uid} में हो (इसे सिर्फ़ Firebase Console से बनाया जा सकता है)
+//  - लॉगिन किया हुआ कोई भी व्यक्ति सामग्री पढ़ सकता है, पर बदल सिर्फ़ Admin सकता है
+//  - हर यूज़र का निजी डेटा (users/{uid}/...) सिर्फ़ वही और Admin पढ़ सकते हैं
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // ---- Admin की सूची: अपना दस्तावेज़ सिर्फ़ पढ़ सकते हैं, कोई लिख नहीं सकता ----
+    match /admins/{uid} {
+      allow get: if isOwner(uid);
+      allow list, write: if false;
+    }
+
+    // ---- यूज़र की प्रोफ़ाइल और निजी इतिहास ----
+    match /users/{uid} {
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      // यूज़र सिर्फ़ ये चार field अपने दस्तावेज़ में लिख सकता है
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['label', 'lastLoginAt', 'deityId', 'customDeity']);
+      allow delete: if isAdmin();
+
+      match /history/{entryId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if isOwner(uid);
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+
+      match /quizResults/{resultId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid);
+        allow update: if false;
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+    }
+
+    // ---- सार्वजनिक सामग्री: पढ़ना सबको (लॉगिन के बाद), लिखना सिर्फ़ Admin ----
+    match /deities/{id}       { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /temples/{id}       { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /videos/{id}        { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /books/{id}         { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /quizzes/{id}       { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /rashifal/{id}      { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /festivals/{id}     { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /dailyContent/{id}  { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /dailyInfo/{id}     { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /notices/{id}       { allow read: if signedIn(); allow write: if isAdmin(); }
+
+    // बाकी सब बंद
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

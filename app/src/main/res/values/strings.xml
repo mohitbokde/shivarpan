@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ऐप -->
+    <string name="app_name">शिवार्पण</string>
+    <string name="tagline">ज्ञान • भक्ति • दर्शन</string>
+    <string name="notif_channel_name">दैनिक कथा और सूचनाएँ</string>
+
+    <!-- सामान्य -->
+    <string name="back">वापस</string>
+    <string name="retry">दोबारा कोशिश करें</string>
+    <string name="next">आगे बढ़ें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="ok">ठीक है</string>
+    <string name="save">सहेजें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="all">सभी</string>
+
+    <!-- गड़बड़ियाँ -->
+    <string name="err_generic">कुछ गड़बड़ हो गई। कृपया दोबारा कोशिश करें।</string>
+    <string name="err_offline">इंटरनेट नहीं मिल रहा। कनेक्शन जाँचकर दोबारा कोशिश करें।</string>
+    <string name="err_permission">आपको यह जानकारी देखने की अनुमति नहीं है।</string>
+    <string name="err_no_youtube_key">YouTube की key अभी जुड़ी नहीं है। Admin Panel से वीडियो जोड़ें, या key डालकर APK दोबारा बनाएँ।</string>
+
+    <!-- सेटअप अधूरा -->
+    <string name="setup_title">सेटअप अधूरा है</string>
+    <string name="setup_body">इस APK में Firebase की चाबी (google-services.json) नहीं जुड़ी है, इसलिए ऐप आगे नहीं चल सकता।\n\nक्या करना है:\n1. GitHub में अपनी repo खोलें।\n2. Settings → Secrets and variables → Actions में जाएँ।\n3. GOOGLE_SERVICES_JSON नाम से secret बनाकर google-services.json फ़ाइल की पूरी सामग्री चिपकाएँ।\n4. Actions → Run workflow दबाकर APK दोबारा बनवाएँ।\n\nपूरा तरीका docs/01_FIREBASE_SETUP.md में लिखा है।</string>
+
+    <!-- लॉगिन -->
+    <string name="login_title">सुरक्षित प्रवेश</string>
+    <string name="login_subtitle">ऐप में प्रवेश करने के लिए पासवर्ड दर्ज करें।</string>
+    <string name="login_hint">पासवर्ड दर्ज करें</string>
+    <string name="login_button">प्रवेश करें</string>
+    <string name="login_wrong">पासवर्ड गलत है</string>
+    <string name="login_too_many">बहुत बार कोशिश हो गई। कुछ देर बाद दोबारा कोशिश करें।</string>
+
+    <!-- पहली बार -->
+    <string name="welcome_title">आपका स्वागत है 🙏</string>
+    <string name="welcome_sub">अपनी आध्यात्मिक यात्रा शुरू करें</string>
+    <string name="pick_title">अपना आराध्य चुनें</string>
+    <string name="pick_sub">आपके चुने हुए आराध्य के अनुसार आपको दैनिक कथा, श्लोक और दर्शन मिलेंगे।</string>
+    <string name="pick_other_name">आराध्य का नाम लिखें</string>
+
+    <!-- आराध्य -->
+    <string name="aar_mahadev">महादेव</string>
+    <string name="aar_durga">माँ दुर्गा</string>
+    <string name="aar_vishnu">श्री विष्णु</string>
+    <string name="aar_ram">श्री राम</string>
+    <string name="aar_krishna">श्री कृष्ण</string>
+    <string name="aar_hanuman">श्री हनुमान</string>
+    <string name="aar_kalbhairav">काल भैरव</string>
+    <string name="aar_lalita">माँ ललिता त्रिपुरसुंदरी</string>
+    <string name="aar_dashamahavidya">दशमहाविद्या</string>
+    <string name="aar_other">अन्य आराध्य</string>
+
+    <string name="greet_mahadev">हर हर महादेव</string>
+    <string name="greet_durga">जय माता दी</string>
+    <string name="greet_vishnu">जय श्री हरि</string>
+    <string name="greet_ram">जय श्री राम</string>
+    <string name="greet_krishna">जय श्री कृष्ण</string>
+    <string name="greet_hanuman">जय बजरंग बली</string>
+    <string name="greet_kalbhairav">जय काल भैरव</string>
+    <string name="greet_lalita">जय माँ ललिता</string>
+    <string name="greet_dashamahavidya">जय माँ महाविद्या</string>
+    <string name="greet_other">ॐ नमो नमः</string>
+
+    <!-- नीचे की पट्टी -->
+    <string name="tab_home">होम</string>
+    <string name="tab_darshan">दर्शन</string>
+    <string name="tab_books">पुस्तकें</string>
+    <string name="tab_notices">सूचनाएँ</string>
+    <string name="tab_profile">प्रोफ़ाइल</string>
+
+    <!-- होम -->
+    <string name="today_day">आज का दिन</string>
+    <string name="today_rashifal">आज का राशिफल</string>
+    <string name="today_festival">आज का पर्व</string>
+    <string name="today_aaradhya">आज का आराध्य</string>
+    <string name="today_katha">आज की कथा</string>
+    <string name="today_shlok">आज का श्लोक</string>
+    <string name="today_darshan">आज का दर्शन</string>
+    <string name="today_quiz">आज का Quiz</string>
+    <string name="today_gyaan">आज का ज्ञान</string>
+    <string name="aaradhya_sub">आपके आराध्य की कथा, श्लोक और दर्शन</string>
+    <string name="rahu_kaal">राहु काल</string>
+    <string name="sunrise">सूर्योदय</string>
+    <string name="sunset">सूर्यास्त</string>
+    <string name="no_festival">आज कोई पर्व दर्ज नहीं है</string>
+    <string name="pick_zodiac">अपनी राशि चुनने के लिए यहाँ दबाएँ</string>
+    <string name="rashifal_not_added">आज का राशिफल अभी जोड़ा नहीं गया है।</string>
+    <string name="katha_not_added">आज की कथा अभी जोड़ी नहीं गई है। देवता के पन्ने पर पूरी कथा पढ़ सकते हैं।</string>
+    <string name="gyaan_not_added">आज का ज्ञान अभी जोड़ा नहीं गया है।</string>
+    <string name="home_partial">कुछ जानकारी नहीं मिल सकी। दोबारा कोशिश के लिए यहाँ दबाएँ।</string>
+    <string name="quick_access">त्वरित पहुँच</string>
+    <string name="q_rashifal">राशिफल</string>
+    <string name="q_darshan">दर्शन</string>
+    <string name="q_books">पुस्तकें</string>
+    <string name="q_bhajan">भजन</string>
+    <string name="q_deities">देवता</string>
+    <string name="q_quiz">Quiz</string>
+    <string name="q_history">इतिहास</string>
+    <string name="quiz_card_title">ज्ञान परखें</string>
+    <string name="quiz_card_sub">कथाओं और संस्कृति पर प्रश्न खेलें</string>
+
+    <!-- आज की कथा -->
+    <string name="daily_title">आज की कथा और श्लोक</string>
+    <string name="daily_empty">आज की कथा अभी उपलब्ध नहीं है। कृपया बाद में देखें।</string>
+    <string name="daily_fallback_note">आज की नई कथा अभी जोड़ी नहीं गई, इसलिए देवता के पन्ने की कथा दिखाई जा रही है।</string>
+    <string name="katha">कथा</string>
+    <string name="shlok">संस्कृत श्लोक</string>
+    <string name="usage">सामान्य भक्ति-संदर्भ</string>
+    <string name="intro">परिचय</string>
+
+    <!-- राशिफल -->
+    <string name="rashifal_title">राशिफल</string>
+    <string name="caution">संभावित समस्या / सावधानी</string>
+    <string name="dos">✅ क्या करें</string>
+    <string name="donts">⛔ क्या न करें</string>
+    <string name="rahu_estimated">%1$s के अनुसार गणना से निकाला गया अनुमानित समय</string>
+    <string name="eclipse">ग्रहण</string>
+    <string name="eclipse_none">आज के लिए कोई ग्रहण दर्ज नहीं है।</string>
+    <string name="festival_why">क्यों मनाया जाता है</string>
+    <string name="festival_history">इतिहास / परंपरा</string>
+    <string name="festival_story">संबंधित कथा / ज्ञान</string>
+
+    <!-- राशियाँ -->
+    <string name="z_mesh">मेष</string>
+    <string name="z_vrishabh">वृषभ</string>
+    <string name="z_mithun">मिथुन</string>
+    <string name="z_kark">कर्क</string>
+    <string name="z_singh">सिंह</string>
+    <string name="z_kanya">कन्या</string>
+    <string name="z_tula">तुला</string>
+    <string name="z_vrishchik">वृश्चिक</string>
+    <string name="z_dhanu">धनु</string>
+    <string name="z_makar">मकर</string>
+    <string name="z_kumbh">कुंभ</string>
+    <string name="z_meen">मीन</string>
+
+    <!-- देवता -->
+    <string name="deities_title">देवता</string>
+    <string name="deities_empty">देवताओं की जानकारी अभी जोड़ी नहीं गई है।\nAdmin Panel से जोड़ी जा सकती है।</string>
+    <string name="deity_missing">यह देवता नहीं मिले।</string>
+    <string name="related_temples">संबंधित मंदिर</string>
+    <string name="related_videos">संबंधित वीडियो</string>
+    <string name="dg_mukhya">मुख्य देवता</string>
+    <string name="dg_rudravatar">11 रुद्रावतार</string>
+    <string name="dg_vishnu_avatar">10 विष्णु अवतार</string>
+    <string name="dg_bhairav">11 भैरव</string>
+    <string name="dg_mahavidya">10 महाविद्या</string>
+    <string name="dg_durga_roop">9 दुर्गा रूप</string>
+    <string name="dg_anya">अन्य प्रमुख देवता</string>
+
+    <!-- दर्शन -->
+    <string name="darshan_title">दर्शन</string>
+    <string name="darshan_empty">इस आराध्य के मंदिर अभी जोड़े नहीं गए हैं। कोई दूसरा आराध्य चुनकर देखें।</string>
+    <string name="temple_missing">यह मंदिर नहीं मिला।</string>
+    <string name="temple_history">इतिहास और महत्व</string>
+    <string name="darshan_video">दर्शन वीडियो</string>
+    <string name="temple_no_video">इस मंदिर का कोई चुना हुआ वीडियो नहीं है। नीचे YouTube से खोजे गए वीडियो देखें।</string>
+    <string name="more_videos">और वीडियो खोजें</string>
+
+    <!-- वीडियो -->
+    <string name="video_title">वीडियो</string>
+    <string name="video_missing">वीडियो नहीं मिला।</string>
+    <string name="video_embed_blocked">इस वीडियो के मालिक ने इसे ऐप के अंदर चलाने की अनुमति नहीं दी है।</string>
+    <string name="open_in_youtube">YouTube में खोलें</string>
+    <string name="search_empty">कोई वीडियो नहीं मिला।</string>
+
+    <!-- भजन -->
+    <string name="bhajan_title">भजन</string>
+    <string name="bhajan_search_hint">भजन खोजें</string>
+    <string name="bhajan_curated">चुने हुए भजन</string>
+    <string name="bhajan_results">\"%1$s\" के नतीजे</string>
+    <string name="bhajan_suggested">%1$s के भजन</string>
+    <string name="bh_shiv">शिव</string>
+    <string name="bh_devi">देवी</string>
+    <string name="bh_ram">राम</string>
+    <string name="bh_hanuman">हनुमान</string>
+    <string name="bh_krishna">कृष्ण</string>
+    <string name="bh_other">अन्य</string>
+
+    <!-- किताबें -->
+    <string name="books_title">पुस्तकें</string>
+    <string name="books_search_hint">किताब या लेखक खोजें</string>
+    <string name="books_empty">पुस्तकालय अभी खाली है। Admin Panel से किताबें जोड़ी जाएँगी।</string>
+    <string name="books_none_match">इस खोज से कोई किताब नहीं मिली।</string>
+    <string name="book_missing">यह किताब नहीं मिली।</string>
+    <string name="book_downloading">किताब खुल रही है…</string>
+    <string name="pdf_open_failed">यह PDF खुल नहीं सकी। फ़ाइल खराब या पासवर्ड वाली हो सकती है।</string>
+    <string name="bk_ved">वेद</string>
+    <string name="bk_upanishad">उपनिषद</string>
+    <string name="bk_puran">पुराण</string>
+    <string name="bk_shiv">शिव</string>
+    <string name="bk_devi">देवी / शक्ति</string>
+    <string name="bk_ramayan">रामायण</string>
+    <string name="bk_mahabharat">महाभारत</string>
+    <string name="bk_sanskriti">भारतीय संस्कृति</string>
+    <string name="bk_katha">धार्मिक कथाएँ</string>
+    <string name="bk_gyan">ज्ञान</string>
+    <string name="bk_other">अन्य</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quiz</string>
+    <string name="quiz_empty">अभी कोई Quiz नहीं है। Admin Panel से जोड़े जाएँगे।</string>
+    <string name="quiz_missing">यह Quiz नहीं मिला।</string>
+    <string name="quiz_questions_count">%1$d प्रश्न</string>
+    <string name="quiz_best">सर्वश्रेष्ठ: %1$d/%2$d</string>
+    <string name="quiz_history">पूरे किए हुए Quiz</string>
+    <string name="quiz_progress">प्रश्न %1$d / %2$d</string>
+    <string name="quiz_correct">सही उत्तर! 🙏</string>
+    <string name="quiz_wrong">गलत उत्तर। सही उत्तर हरे रंग में है।</string>
+    <string name="quiz_next">अगला प्रश्न</string>
+    <string name="quiz_result">नतीजा देखें</string>
+    <string name="quiz_done">Quiz पूरा हुआ</string>
+    <string name="quiz_saved">आपका नतीजा आपके इतिहास में जोड़ा गया है।</string>
+    <string name="quiz_again">दोबारा खेलें</string>
+
+    <!-- इतिहास / कैलेंडर -->
+    <string name="history_title">मेरा कैलेंडर और इतिहास</string>
+    <string name="history_of">%1$s का इतिहास</string>
+    <string name="history_sub">किस दिन क्या पढ़ा, देखा या Quiz किया</string>
+    <string name="history_empty_day">इस दिन की कोई गतिविधि दर्ज नहीं है।</string>
+    <string name="h_read">पढ़ा</string>
+    <string name="h_katha">कथा देखी</string>
+    <string name="h_darshan">दर्शन</string>
+    <string name="h_video">वीडियो देखा</string>
+    <string name="h_quiz">Quiz किया</string>
+    <string name="h_other">गतिविधि</string>
+
+    <!-- सूचनाएँ -->
+    <string name="notices_title">सूचनाएँ</string>
+    <string name="notices_empty">अभी कोई सूचना नहीं है।</string>
+
+    <!-- प्रोफ़ाइल -->
+    <string name="profile_title">प्रोफ़ाइल</string>
+    <string name="current_aaradhya">आपका आराध्य</string>
+    <string name="change_aaradhya">आराध्य बदलें</string>
+    <string name="notif_settings">सूचना सेटिंग</string>
+    <string name="notif_daily">रोज़ की कथा और श्लोक</string>
+    <string name="notif_festival">पर्व और त्योहार</string>
+    <string name="notif_general">महत्वपूर्ण ज्ञान और सूचनाएँ</string>
+    <string name="app_settings">ऐप सेटिंग</string>
+    <string name="city_label">शहर</string>
+    <string name="city_sub">सूर्योदय, सूर्यास्त और राहु काल की गणना इसी शहर के अनुसार होती है।</string>
+    <string name="theme_label">थीम</string>
+    <string name="theme_value">Divine Premium Blue (डार्क)</string>
+    <string name="privacy">गोपनीयता</string>
+    <string name="privacy_body">यह ऐप आपसे नाम, ईमेल या फ़ोन नंबर नहीं माँगता। लॉगिन सिर्फ़ पासवर्ड से होता है।\n\nऐप सिर्फ़ ये चीज़ें सहेजता है: आपका चुना हुआ आराध्य, आपने कौन-सी कथा, किताब, वीडियो या Quiz देखा/किया, Quiz के अंक और आख़िरी लॉगिन की तारीख।\n\nआपका यह इतिहास सिर्फ़ आप और Admin देख सकते हैं। दूसरा यूज़र इसे नहीं देख सकता।</string>
+    <string name="about">ऐप के बारे में</string>
+    <string name="app_info">ऐप की जानकारी · संस्करण %1$s</string>
+    <string name="about_body">शिवार्पण\nज्ञान • भक्ति • दर्शन\n\nआपके आराध्य के अनुसार रोज़ की कथा, श्लोक, दर्शन, भजन, पुस्तकें और Quiz देने वाला भक्ति-मंच।\n\nसंस्करण %1$s</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="logout_confirm">क्या आप ऐप से बाहर निकलना चाहते हैं? दोबारा खोलने पर पासवर्ड डालना होगा।</string>
+
+    <!-- Admin -->
+    <string name="admin_panel">Admin Panel</string>
+    <string name="admin_panel_sub">सामग्री, यूज़र और गतिविधि सँभालें</string>
+    <string name="admin_denied">यह हिस्सा सिर्फ़ Admin के लिए है।</string>
+    <string name="admin_users">यूज़र और गतिविधि</string>
+    <string name="admin_users_sub">दोनों यूज़र की गतिविधि और इतिहास देखें</string>
+    <string name="admin_users_empty">अभी किसी यूज़र ने लॉगिन नहीं किया है।</string>
+    <string name="admin_user_deity">आराध्य: %1$s</string>
+    <string name="admin_user_last">आख़िरी लॉगिन: %1$s</string>
+    <string name="admin_user_open">इतिहास देखें →</string>
+    <string name="admin_content">सामग्री प्रबंधन</string>
+    <string name="admin_add">+ नया जोड़ें</string>
+    <string name="admin_list_empty">अभी कुछ जोड़ा नहीं गया है।</string>
+    <string name="admin_unknown">यह सूची नहीं मिली।</string>
+    <string name="admin_delete_confirm">क्या आप इसे हमेशा के लिए हटाना चाहते हैं?</string>
+    <string name="admin_sample">नमूना डेटा</string>
+    <string name="admin_sample_body">मुख्य देवता, 10 विष्णु अवतार, 9 दुर्गा रूप, 10 महाविद्या, कुछ प्रसिद्ध मंदिर और 4 Quiz एक बार में डालें। जो पहले से मौजूद है उसे नहीं छुआ जाएगा। चित्र और YouTube वीडियो आपको खुद जोड़ने होंगे।</string>
+    <string name="admin_sample_button">नमूना डेटा डालें</string>
+    <string name="admin_sample_done">%1$d दस्तावेज़ जोड़े गए</string>
+    <string name="admin_notify">सूचना भेजना</string>
+    <string name="admin_notify_body">रोज़ की सूचना Firebase Console से भेजी जाती है (मुफ़्त):\n\n1. Firebase Console → Messaging → New campaign → Notifications।\n2. शीर्षक और संदेश लिखें।\n3. Target में Topic चुनें: daily_mahadev, daily_durga, daily_vishnu, daily_ram, daily_krishna, daily_hanuman, daily_kalbhairav, daily_lalita, daily_dashamahavidya, daily_other, festival या general।\n4. Additional options → Custom data में key: route और value: daily (या rashifal, quizzes, books, bhajan, darshan) डालें। टैप करने पर वही स्क्रीन खुलेगी।\n5. Schedule से रोज़ का समय तय कर सकते हैं।\n\nऐप के अंदर की सूची के लिए ऊपर \"सूचनाएँ\" में भी वही संदेश जोड़ें।</string>
+    <string name="admin_err_required">\"%1$s\" भरना ज़रूरी है।</string>
+    <string name="admin_err_date">तारीख साल-महीना-दिन में लिखें, जैसे 2026-11-26।</string>
+    <string name="admin_err_slug">पहचान में सिर्फ़ अंग्रेज़ी छोटे अक्षर, अंक, - और _ चलेंगे।</string>
+    <string name="admin_err_video">YouTube का सही लिंक या 11 अक्षर की ID डालें।</string>
+    <string name="admin_err_number">\"%1$s\" में सिर्फ़ संख्या लिखें।</string>
+    <string name="admin_video_hint">YouTube का पूरा लिंक या सिर्फ़ 11 अक्षर की ID चिपकाएँ।</string>
+    <string name="admin_upload_hint">लिंक चिपकाएँ, या नीचे के बटन से फ़ोन की फ़ाइल चुनें।</string>
+    <string name="admin_pick_image">फ़ोन से चित्र चुनें</string>
+    <string name="admin_pick_pdf">फ़ोन से PDF चुनें</string>
+</resources>
