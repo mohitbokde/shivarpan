@@ -62,7 +62,7 @@ class AdminRepository {
         return safe.ifBlank { "file" }
     }
 
-    /** assets/seed/*.json के प्रारंभिक डेटा को Firestore में डालता है (जो पहले से है उसे छूता नहीं)। */
+    /** seed की JSON फ़ाइलों के प्रारंभिक डेटा को Firestore में डालता है (जो पहले से है उसे छूता नहीं)। */
     suspend fun seedSamples(): Int = withContext(Dispatchers.IO) {
         var written = 0
         val files = listOf("deities.json" to "deities", "temples.json" to "temples", "quizzes.json" to "quizzes")
